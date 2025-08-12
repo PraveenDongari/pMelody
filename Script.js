@@ -1,4 +1,5 @@
-const API_KEY = '278a7db2ce0103b455646d9b35c80fe9d0f156e8'; // Your Serper.dev API Key
+//const API_KEY = '278a7db2ce0103b455646d9b35c80fe9d0f156e8'; // Your Serper.dev API Key
+const apiKey = process.env.OPENAI_API_KEY;
 
 async function searchYouTube() {
   const userInput = document.getElementById("search-input").value.trim();
